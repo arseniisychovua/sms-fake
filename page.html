@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="3">
+  <title>Fake SMS</title>
+  <style>
+    body { max-width: 640px; margin: 0 auto; padding: 24px 16px; font: 16px/1.4 system-ui, sans-serif; }
+    h1 { margin: 0; font-size: 22px; }
+    article { padding: 12px 0; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h1>Fake SMS</h1>
+  {{range .}}
+  <article><b>{{.To}}</b> <small>{{.At.Format "15:04:05"}} UTC</small><br>{{.Text}}</article>
+  {{else}}
+  <p>Nothing yet.</p>
+  {{end}}
+</body>
+</html>
